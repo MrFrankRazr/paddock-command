@@ -2,6 +2,14 @@
   "event": "2026 Qatar Grand Prix",
   "updates": [
     {
+      "time": "2026-11-28T19:18:00Z",
+      "category": "Qualifying results",
+      "title": "Russell takes Qatar pole as Mercedes locks out the front row",
+      "body": "Russell qualified first in 1:21.695, 0.128 seconds ahead of Antonelli. Norris and Piastri took third and fourth, followed by Hadjar and Verstappen. Pérez carries a five-place penalty from Las Vegas; the final FIA grid remains subject to confirmation.",
+      "sourceLabel": "Formula 1 official qualifying report",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
+    },
+    {
       "time": "2026-11-28T15:42:00Z",
       "category": "FP3 results",
       "title": "Antonelli tops all three Qatar practice sessions",
