@@ -2,6 +2,14 @@
   "event": "2026 Qatar Grand Prix",
   "updates": [
     {
+      "time": "2026-11-29T17:38:00Z",
+      "category": "Provisional race result",
+      "title": "Antonelli wins Qatar as Mercedes finishes one-two",
+      "body": "Antonelli took his tenth win of 2026, 31.476s ahead of Russell after debris disrupted the pole-sitter’s race. Piastri finished third, Verstappen fourth and Norris fifth. Red Bull and McLaren provisionally tie on 456 points. Final FIA classification pending.",
+      "sourceLabel": "Formula 1 official race report",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+    },
+    {
       "time": "2026-11-29T15:05:00Z",
       "category": "Official starting grid",
       "title": "Mercedes heads confirmed Qatar starting grid",
