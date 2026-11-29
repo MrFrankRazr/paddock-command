@@ -2,6 +2,14 @@
   "event": "2026 Qatar Grand Prix",
   "updates": [
     {
+      "time": "2026-11-29T15:05:00Z",
+      "category": "Official starting grid",
+      "title": "Mercedes heads confirmed Qatar starting grid",
+      "body": "Formula 1 confirmed Russell and Antonelli on the front row, with Norris and Piastri next. Câmara starts 18th after his qualifying penalty; Pérez starts 22nd. The published grid supersedes the provisional order.",
+      "sourceLabel": "Formula 1 official starting grid",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX"
+    },
+    {
       "time": "2026-11-28T20:00:00Z",
       "category": "FIA grid penalty",
       "title": "Câmara receives three-place Qatar grid penalty",
