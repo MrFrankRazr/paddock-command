@@ -2,6 +2,30 @@
   "event": "2026 Qatar Grand Prix",
   "updates": [
     {
+      "time": "2026-11-29T19:45:00Z",
+      "category": "Final championship points",
+      "title": "Red Bull and McLaren level heading to Abu Dhabi",
+      "body": "FIA document 51 lists Red Bull third and McLaren fourth, both on 456 points. Ferrari is second on 531. Russell holds third in the drivers’ standings on 282, ahead of Hamilton (275) and Norris (274).",
+      "sourceLabel": "FIA document 51 — Championship points",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf"
+    },
+    {
+      "time": "2026-11-29T19:40:00Z",
+      "category": "Final race classification",
+      "title": "FIA confirms Antonelli’s Qatar victory",
+      "body": "Document 50 confirms Antonelli, Russell and Piastri on the podium, with no change to the provisional top ten. Antonelli also set the fastest lap in 1:25.407. Classification subject to routine technical checks.",
+      "sourceLabel": "FIA document 50 — Final race classification",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf"
+    },
+    {
+      "time": "2026-11-29T18:47:00Z",
+      "category": "FIA post-race decision",
+      "title": "Aston Martin fined for unsafe pit-stop procedure",
+      "body": "The stewards fined Aston Martin €30,000, of which €20,000 is suspended for 12 months, after Stroll was signalled to leave with the jack still in place. No change to race positions.",
+      "sourceLabel": "FIA document 48 — Unsafe act",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_18_-_unsafe_act.pdf"
+    },
+    {
       "time": "2026-11-29T17:38:00Z",
       "category": "Provisional race result",
       "title": "Antonelli wins Qatar as Mercedes finishes one-two",
