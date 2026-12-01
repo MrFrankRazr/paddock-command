@@ -1,101 +1,29 @@
 {
-  "event": "2026 Qatar Grand Prix",
+  "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
-      "time": "2026-11-29T19:45:00Z",
-      "category": "Final championship points",
-      "title": "Red Bull and McLaren level heading to Abu Dhabi",
-      "body": "FIA document 51 lists Red Bull third and McLaren fourth, both on 456 points. Ferrari is second on 531. Russell holds third in the drivers’ standings on 282, ahead of Hamilton (275) and Norris (274).",
-      "sourceLabel": "FIA document 51 — Championship points",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf"
+      "time": "2026-12-01T12:11:00Z",
+      "category": "Championship watch",
+      "title": "McLaren and Red Bull face a level-points finale",
+      "body": "Both teams have 456 points with one race remaining. Piastri expects a difficult contest after back-to-back podiums; Red Bull currently holds third on countback. Whichever team outscores the other at Yas Marina finishes ahead.",
+      "sourceLabel": "Formula Live Pulse — December 1 reporting",
+      "sourceUrl": "https://blog.f1livepulse.com/piastri-warns-mclaren-must-beat-its-best-to-catch-red-bull"
     },
     {
-      "time": "2026-11-29T19:40:00Z",
-      "category": "Final race classification",
-      "title": "FIA confirms Antonelli’s Qatar victory",
-      "body": "Document 50 confirms Antonelli, Russell and Piastri on the podium, with no change to the provisional top ten. Antonelli also set the fastest lap in 1:25.407. Classification subject to routine technical checks.",
-      "sourceLabel": "FIA document 50 — Final race classification",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf"
-    },
-    {
-      "time": "2026-11-29T18:47:00Z",
-      "category": "FIA post-race decision",
-      "title": "Aston Martin fined for unsafe pit-stop procedure",
-      "body": "The stewards fined Aston Martin €30,000, of which €20,000 is suspended for 12 months, after Stroll was signalled to leave with the jack still in place. No change to race positions.",
-      "sourceLabel": "FIA document 48 — Unsafe act",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_18_-_unsafe_act.pdf"
-    },
-    {
-      "time": "2026-11-29T17:38:00Z",
-      "category": "Provisional race result",
-      "title": "Antonelli wins Qatar as Mercedes finishes one-two",
-      "body": "Antonelli took his tenth win of 2026, 31.476s ahead of Russell after debris disrupted the pole-sitter’s race. Piastri finished third, Verstappen fourth and Norris fifth. Red Bull and McLaren provisionally tie on 456 points. Final FIA classification pending.",
-      "sourceLabel": "Formula 1 official race report",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
-    },
-    {
-      "time": "2026-11-29T15:05:00Z",
-      "category": "Official starting grid",
-      "title": "Mercedes heads confirmed Qatar starting grid",
-      "body": "Formula 1 confirmed Russell and Antonelli on the front row, with Norris and Piastri next. Câmara starts 18th after his qualifying penalty; Pérez starts 22nd. The published grid supersedes the provisional order.",
-      "sourceLabel": "Formula 1 official starting grid",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX"
-    },
-    {
-      "time": "2026-11-28T20:00:00Z",
-      "category": "FIA grid penalty",
-      "title": "Câmara receives three-place Qatar grid penalty",
-      "body": "The stewards penalised Câmara for impeding Bortoleto at Turn 16 in qualifying. He qualified 15th; the penalty would move him to 18th before any other grid adjustments. The final FIA starting grid is not yet confirmed.",
-      "sourceLabel": "FIA document 36 — Câmara penalty",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf"
-    },
-    {
-      "time": "2026-11-28T19:18:00Z",
-      "category": "Qualifying results",
-      "title": "Russell takes Qatar pole as Mercedes locks out the front row",
-      "body": "Russell qualified first in 1:21.695, 0.128 seconds ahead of Antonelli. Norris and Piastri took third and fourth, followed by Hadjar and Verstappen. Pérez carries a five-place penalty from Las Vegas; the final FIA grid remains subject to confirmation.",
-      "sourceLabel": "Formula 1 official qualifying report",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
-    },
-    {
-      "time": "2026-11-28T15:42:00Z",
-      "category": "FP3 results",
-      "title": "Antonelli tops all three Qatar practice sessions",
-      "body": "Antonelli set a 1:22.400 in FP3, with Russell 0.249 seconds behind and Verstappen third, 0.510 seconds back. Hadjar and Leclerc completed the top five. Qualifying begins at 10:00 a.m. PST.",
-      "sourceLabel": "Formula 1 official FP3 report",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO"
-    },
-    {
-      "time": "2026-11-27T18:32:00Z",
-      "category": "FP2 classification",
-      "title": "Antonelli completes a Friday sweep at Lusail",
-      "body": "Kimi Antonelli lowered the Friday benchmark to 1:23.077. George Russell closed to 0.127 seconds, and McLaren took third and fourth with Lando Norris and Oscar Piastri.",
-      "sourceLabel": "FIA FP2 classification",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_2_classification.pdf"
-    },
-    {
-      "time": "2026-11-27T14:45:00Z",
-      "category": "FP1 classification",
-      "title": "Mercedes leads opening Qatar practice",
-      "body": "Kimi Antonelli set a 1:23.217 to lead George Russell by 0.507 seconds. Isack Hadjar was third for Red Bull.",
-      "sourceLabel": "FIA FP1 classification",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_free_practice_1_classification.pdf"
-    },
-    {
-      "time": "2026-11-23T21:03:14Z",
-      "category": "Weekend preview",
-      "title": "Qatar race week opens at Lusail",
-      "body": "FP1 starts Friday at 5:30 a.m. PST, qualifying starts Saturday at 10:00 a.m. PST, and Sunday’s 57-lap Grand Prix starts at 8:00 a.m. PST.",
-      "sourceLabel": "Formula 1 official timetable",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
-    },
-    {
-      "time": "2026-11-23T21:03:14Z",
+      "time": "2026-12-01T11:52:00Z",
       "category": "Tyre strategy",
-      "title": "Pirelli’s 27-lap tyre limit puts two stops on the agenda",
-      "body": "The cap applies to each set across the weekend, including laps run under the Safety Car or Virtual Safety Car. Pirelli has selected C1 hard, C2 medium and C3 soft.",
-      "sourceLabel": "Autosport reporting on Pirelli’s tyre limit",
-      "sourceUrl": "https://www.autosport.com/f1/news/pirelli-reintroduces-stint-limit-for-f1-qatar-gp/10875958/"
+      "title": "Pirelli previews a flexible tyre strategy at Yas Marina",
+      "body": "C3 hard, C4 medium and C5 soft are selected. Pirelli expects tyre temperature and degradation to shape the choice between stop strategies as the race moves into the evening.",
+      "sourceLabel": "Pirelli — official Abu Dhabi preview",
+      "sourceUrl": "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
+    },
+    {
+      "time": "2026-11-30T11:11:00Z",
+      "category": "Weekend preview",
+      "title": "Abu Dhabi closes the 2026 season on December 4–6",
+      "body": "The standard 58-lap weekend starts Friday at 1:30 a.m. PST. Saturday qualifying is at 6:00 a.m. PST; Sunday’s Grand Prix is at 5:00 a.m. PST. Russell, Hamilton and Norris are separated by eight points.",
+      "sourceLabel": "Sky Sports — race-week schedule (cross-checked with official F1 timetable)",
+      "sourceUrl": "https://www.skysports.com/f1/news/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports"
     }
   ]
 }
