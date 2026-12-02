@@ -243,6 +243,17 @@
 <section class="analytics-panel"><div class="analytics-panel-head compact"><div><p class="eyebrow">YOUR RECORD</p><h2>Prediction scorecard</h2></div></div><div id="predictorScorecard"></div></section>
 </div>
 <section class="analytics-panel predictor-history-panel"><div class="analytics-panel-head"><div><p class="eyebrow">SEASON LOG</p><h2>Fan Picks History</h2><p>Saved locally in this browser. Scored automatically when official race classifications are published.</p></div></div><div class="predictor-history" id="predictorHistory"></div></section>
+<section class="analytics-panel" id="pc-fan-picks-guide" aria-labelledby="pc-fan-picks-guide-title" style="margin-top:22px;line-height:1.65">
+<div class="analytics-panel-head compact"><div><p class="eyebrow">F1 PODIUM PREDICTIONS · HOW TO PLAY</p><h2 id="pc-fan-picks-guide-title">How to make and score an F1 podium prediction</h2></div></div>
+<p>Fan Picks is a free, browser-based Formula 1 podium prediction tool. Select the three drivers you expect to finish first, second and third in the next scheduled Grand Prix, then return once results are available to see your score.</p>
+<h3 style="margin:18px 0 6px">Make a pick before lights out</h3>
+<p>Use the current season, choose three different drivers in finishing order and select Save prediction. You can update or clear a saved pick while the race is still open. Picks lock at the scheduled start; they are stored locally in this browser, not in a synced account. Clearing site data or changing browsers can remove access to your saved picks.</p>
+<h3 style="margin:18px 0 6px">How the nine-point score works</h3>
+<p>Each exact podium position earns 3 points. A driver who finishes on the podium in a different position earns 1 point; a driver outside the podium earns 0. A perfect prediction earns 9 points. For example, if you predict A–B–C and the actual podium is A–C–D, A earns 3, C earns 1 and B earns 0, for a total of 4 out of 9. Scoring appears when published race results are available.</p>
+<h3 style="margin:18px 0 6px">Use the off-season to research your next picks</h3>
+<p>When the current championship has no upcoming race, new picks close. Historical seasons let you review saved picks for that season rather than submit a new prediction. Prepare for the next race with recent results, qualifying context and circuit characteristics. Fan Picks is for entertainment and does not involve wagering.</p>
+<p style="margin-top:14px">Explore the <a href="/form.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">driver form guide</a>, <a href="/compare.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">driver comparison tool</a>, <a href="/calendar.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">F1 race calendar</a> and <a href="/race-weekend.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">Race Weekend Center</a>. To explore championship points rather than forecast a podium, use the <a href="/scenario.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">Championship Scenario Calculator</a>.</p>
+</section>
 </section>
 <section class="view content-view" data-view-panel="winners" id="view-winners">
 <div class="page-title"><div><p class="eyebrow">VICTORY LANE</p><h1>Race Winners</h1></div><span class="season-chip" id="winnerSeasonChip"></span></div>
@@ -300,7 +311,7 @@
 </section>
 </div>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
-<script defer="" src="app.js?v=2.7.9-html-routes"></script>
+<script defer="" src="app.js?v=20261202-scenario-sprint-fix"></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "9d15c70925cf4a25bcc187e2603683f0"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

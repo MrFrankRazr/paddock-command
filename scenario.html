@@ -207,6 +207,17 @@
 </section>
 <section class="analytics-panel"><div class="analytics-panel-head compact"><div><p class="eyebrow">PROJECTED ORDER</p><h2>Championship impact</h2></div></div><div id="scenarioResults"><div class="skeleton tall"></div></div></section>
 </div>
+<section class="analytics-panel" id="pc-scenario-guide" aria-labelledby="pc-scenario-guide-title" style="margin-top:22px;line-height:1.65">
+<div class="analytics-panel-head compact"><div><p class="eyebrow">F1 CHAMPIONSHIP POINTS · HOW TO USE</p><h2 id="pc-scenario-guide-title">How the F1 championship scenario calculator works</h2></div></div>
+<p>Compare two Formula 1 drivers by adding hypothetical race and sprint points to the selected season standings. The calculator shows how their projected totals and positions change; it is a what-if tool, not a prediction of the official result.</p>
+<h3 style="margin:18px 0 6px">Build a championship scenario</h3>
+<p>Choose a season in the header, select two different drivers, and set distinct Grand Prix finishing positions. If sprint controls are available, choose distinct sprint finishes or leave a sprint position unselected. The projected order updates automatically. Reset restores the default driver and finishing-position selections.</p>
+<h3 style="margin:18px 0 6px">Worked example: can a 5-point gap be overturned?</h3>
+<p>In a hypothetical full-points race using a 25-point win and an 18-point second place, Driver A starts on 100 points and Driver B on 95. If B wins and A finishes second, B reaches 120 and A reaches 118: a seven-point swing puts B two points ahead. No sprint points or other drivers' new results are included in this example.</p>
+<h3 style="margin:18px 0 6px">What the projection includes and excludes</h3>
+<p>The tool infers points for each finishing position from the selected season's published results, with fallback points tables when no results are available. Only the two chosen drivers receive hypothetical points; the other totals remain unchanged. Equal projected totals retain the prior standings order, rather than recalculating official countback. Historical scoring rules, shortened races, penalties and incomplete results can produce different official outcomes. Even after a season ends you can explore a hypothetical additional round, not an actual scheduled race.</p>
+<p style="margin-top:14px">Start with the <a href="/standings.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">F1 championship standings</a> and <a href="/understanding-f1-standings.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">standings explainer</a>, compare recent performance in <a href="/compare.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">driver head-to-head statistics</a>, or make a separate podium forecast with <a href="/predictions.html" style="color:#79d7ff;text-decoration:underline;text-underline-offset:3px">Fan Picks</a>.</p>
+</section>
 </section>
 <section class="view content-view" data-view-panel="myf1" id="view-myf1">
 <div class="page-title"><div><p class="eyebrow">YOUR PADDOCK</p><h1>My Paddock</h1><p class="page-subtitle">Pin favorite drivers, constructors and circuits to your personal command board. Favorites stay on this device in your browser.</p></div><span class="season-chip" id="myf1SeasonChip"></span></div>
@@ -300,7 +311,7 @@
 </section>
 </div>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
-<script defer="" src="app.js?v=2.7.9-html-routes"></script>
+<script defer="" src="app.js?v=20261202-scenario-sprint-fix"></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "9d15c70925cf4a25bcc187e2603683f0"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

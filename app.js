@@ -470,6 +470,7 @@ function inferPointsMap(kind='race'){
 }
 function scenarioPositionOptions(max=20,none=false){ return `${none?'<option value="0">Not selected</option>':''}${Array.from({length:max},(_,i)=>`<option value="${i+1}">P${i+1}</option>`).join('')}`; }
 function scenarioRace(){ return state.season===CURRENT_YEAR?(upcomingRace()||null):null; }
+function scenarioHasSprint(r=scenarioRace()){ return !!r?.Sprint || (state.season!==CURRENT_YEAR && state.analytics.sprints.length>0); }
 function renderScenarioControls(){
   const a=$('#scenarioDriverA'),b=$('#scenarioDriverB'),ra=$('#scenarioRaceA'),rb=$('#scenarioRaceB'),sa=$('#scenarioSprintA'),sb=$('#scenarioSprintB'); if(!a||!b)return false;
   if(state.drivers.length<2){ $('#scenarioResults').innerHTML='<div class="error-box"><b>Scenario unavailable.</b>At least two drivers are required.</div>';return false; }
@@ -478,15 +479,15 @@ function renderScenarioControls(){
   if(!state.scenario.b||!driverStandingById(state.scenario.b)||state.scenario.b===state.scenario.a)state.scenario.b=state.drivers[1].Driver.driverId;
   a.innerHTML=opts;b.innerHTML=opts;a.value=state.scenario.a;b.value=state.scenario.b;
   const max=Math.max(20,state.drivers.length);ra.innerHTML=scenarioPositionOptions(max);rb.innerHTML=scenarioPositionOptions(max);ra.value=state.scenario.raceA;rb.value=state.scenario.raceB;
-  const r=scenarioRace(),hasSprint=!!r?.Sprint || (state.season!==CURRENT_YEAR && state.analytics.sprints.length>0); $$('.scenario-sprint-field').forEach(x=>x.classList.toggle('hidden',!hasSprint));
+  const r=scenarioRace(),hasSprint=scenarioHasSprint(r); $$('.scenario-sprint-field').forEach(x=>x.classList.toggle('hidden',!hasSprint));
   sa.innerHTML=scenarioPositionOptions(8,true);sb.innerHTML=scenarioPositionOptions(8,true);sa.value=hasSprint?state.scenario.sprintA:0;sb.value=hasSprint?state.scenario.sprintB:0;
   $('#scenarioRaceLabel').textContent=r?`${r.raceName} · Round ${r.round}${hasSprint?' · Sprint weekend':''}`:`Hypothetical next round after the ${state.season} standings`;
   const note=$('#scenarioRuleNote'); note.textContent=`Points are inferred from results already published for ${state.season}. Historical seasons with dropped-score rules, half-points or special regulations are projections, not official retroactive standings.`;
   return true;
 }
 function projectedDriverStandings(){
-  const raceMap=inferPointsMap('race'),sprintMap=inferPointsMap('sprint'),add=new Map();
-  const put=(id,racePos,sprintPos)=>add.set(id,(raceMap.get(Number(racePos))||0)+(Number(sprintPos)>0?(sprintMap.get(Number(sprintPos))||0):0));
+  const raceMap=inferPointsMap('race'),sprintMap=inferPointsMap('sprint'),add=new Map(),hasSprint=scenarioHasSprint();
+  const put=(id,racePos,sprintPos)=>add.set(id,(raceMap.get(Number(racePos))||0)+(hasSprint&&Number(sprintPos)>0?(sprintMap.get(Number(sprintPos))||0):0));
   put(state.scenario.a,state.scenario.raceA,state.scenario.sprintA);put(state.scenario.b,state.scenario.raceB,state.scenario.sprintB);
   return state.drivers.map(d=>({id:d.Driver.driverId,name:driverFullName(d),team:constructorOfDriver(d),oldPos:Number(d.position),oldPoints:Number(d.points)||0,added:add.get(d.Driver.driverId)||0})).map(x=>({...x,points:x.oldPoints+x.added})).sort((a,b)=>b.points-a.points||a.oldPos-b.oldPos).map((x,i)=>({...x,newPos:i+1}));
 }
