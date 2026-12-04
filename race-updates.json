@@ -2,6 +2,22 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-04T14:22:00Z",
+      "category": "FP2 results",
+      "title": "Norris edges Verstappen in Abu Dhabi FP2",
+      "body": "Norris led the evening session with a 1:25.178, 0.141s ahead of Verstappen and 0.592s ahead of Russell. Leclerc and Antonelli completed the top five. Hadjar was sixth, Piastri seventh and Hamilton eighth. Practice does not alter championship points.",
+      "sourceLabel": "FIA — FP2 classification, document 22",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf"
+    },
+    {
+      "time": "2026-12-04T10:47:00Z",
+      "category": "FP1 results",
+      "title": "Verstappen leads Abu Dhabi FP1 ahead of both Ferraris",
+      "body": "Verstappen set a 1:26.381, with Leclerc 0.254s behind and Hamilton 0.292s back. Piastri was fourth, Iwasa fifth, Antonelli sixth and Norris eighth. Opening practice awards no championship points; FP2 offers a more representative evening running window.",
+      "sourceLabel": "FIA — FP1 classification",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_1_classification.pdf"
+    },
+    {
       "time": "2026-12-01T12:11:00Z",
       "category": "Championship watch",
       "title": "McLaren and Red Bull face a level-points finale",
