@@ -2,6 +2,22 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-05T15:27:00Z",
+      "category": "Qualifying results",
+      "title": "Hadjar earns maiden pole at Yas Marina",
+      "body": "Hadjar set 1:23.956, 0.117s clear of Antonelli. Russell was third, Verstappen fourth, Piastri fifth, Hamilton sixth and Norris seventh. Red Bull and McLaren remain tied on 456 points. Qualifying order is not the final starting grid.",
+      "sourceLabel": "Formula 1 official qualifying report",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q"
+    },
+    {
+      "time": "2026-12-05T11:45:00Z",
+      "category": "FP3 results",
+      "title": "Norris leads final practice ahead of Russell and Piastri",
+      "body": "Norris recorded 1:24.902, with Russell 0.160s behind and Piastri 0.202s back. Verstappen, Antonelli and Hadjar completed the top six.",
+      "sourceLabel": "Formula 1 official FP3 report",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc"
+    },
+    {
       "time": "2026-12-04T14:22:00Z",
       "category": "FP2 results",
       "title": "Norris edges Verstappen in Abu Dhabi FP2",
