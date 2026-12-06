@@ -2,6 +2,14 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-06T17:35:00Z",
+      "category": "FIA post-race decision",
+      "title": "Norris penalty moves Red Bull ahead of McLaren",
+      "body": "FIA document 62 imposes five seconds for a lasting advantage gained off-track at Turn 6. Russell moves to fourth and Norris drops to fifth. Red Bull takes third in the revised constructors’ standings, 485–484 over McLaren. The podium is unchanged; the final FIA classification and points documents remain pending verification.",
+      "sourceLabel": "FIA document 62 — Norris post-race penalty",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf"
+    },
+    {
       "time": "2026-12-06T15:02:00Z",
       "category": "FIA post-race investigation",
       "title": "Norris summoned as third in the constructors’ standings remains unresolved",
