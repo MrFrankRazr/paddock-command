@@ -2,6 +2,22 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-06T18:55:00Z",
+      "category": "FIA championship points",
+      "title": "FIA publishes season points with McLaren appeal caveat",
+      "body": "Document 64 lists Mercedes on 736, Ferrari 545, Red Bull 485 and McLaren 484. Antonelli leads the drivers on 442, ahead of Verstappen on 341 and Russell on 294. The document notes McLaren’s intention to appeal the Norris penalty.",
+      "sourceLabel": "FIA document 64 — Championship points",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf"
+    },
+    {
+      "time": "2026-12-06T18:47:00Z",
+      "category": "Final race classification",
+      "title": "FIA publishes final Abu Dhabi classification subject to appeal notice",
+      "body": "Document 63 retains Verstappen, Piastri and Antonelli on the podium, Russell fourth and Norris fifth after the five-second penalty. The classification is subject to McLaren’s notice of intention to appeal document 62.",
+      "sourceLabel": "FIA document 63 — Final race classification",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf"
+    },
+    {
       "time": "2026-12-06T17:35:00Z",
       "category": "FIA post-race decision",
       "title": "Norris penalty moves Red Bull ahead of McLaren",
