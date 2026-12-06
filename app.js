@@ -48,6 +48,62 @@ function parseStandings(data,key){
   state.season = Number(list?.season || state.season);
   return list?.[key] || [];
 }
+// 2026 Abu Dhabi standings bridge: verified race result and FIA document 62.
+// Apply only to recognizable, superseded data; never overwrite a revised API table.
+const ABU_DHABI_2026_STANDINGS = {
+  decision: '2026-12-06T17:35:00Z',
+  source: 'https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP',
+  teams: [['mercedes',736],['ferrari',545],['redbull',485],['mclaren',484],['racingbulls',116],['alpine',89],['haas',32],['audi',29],['williams',16],['astonmartin',7],['cadillac',0]],
+  drivers: [['antonelli',442],['verstappen',341],['russell',294],['norris',284],['hamilton',283],['leclerc',262],['piastri',200],['hadjar',130],['lawson',91],['gasly',54],['lindblad',38],['colapinto',35],['bearman',24],['bortoleto',15],['hulkenberg',14],['sainz',11],['ocon',7],['alonso',7],['albon',5],['tsunoda',1],['hirakawa',1],['stroll',0],['bottas',0],['perez',0],['camara',0]]
+};
+function standingsCorrectionKey(row, isTeam){
+  const normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  if(!isTeam) return normalize(row.Driver?.familyName);
+  const id=normalize(row.Constructor?.constructorId), name=normalize(row.Constructor?.name);
+  const aliases={redbullracing:'redbull',haasf1team:'haas',haasf1:'haas',rb:'racingbulls',rbf1team:'racingbulls',racingbullsf1team:'racingbulls',visacashapprb:'racingbulls',visacashappracingbulls:'racingbulls',sauber:'audi',audif1team:'audi',cadillacf1team:'cadillac',astonmartinf1team:'astonmartin'};
+  const allowed=new Set(ABU_DHABI_2026_STANDINGS.teams.map(x=>x[0]));
+  return [aliases[id]||id,aliases[name]||name].find(x=>allowed.has(x))||'';
+}
+function correctAbuDhabi2026Standings(season,data,key,rows,now=Date.now()){
+  const unchanged={rows,applied:false};
+  if(Number(season)!==2026 || now<Date.parse(ABU_DHABI_2026_STANDINGS.decision) || !Array.isArray(rows) || !rows.length) return unchanged;
+  const list=data?.MRData?.StandingsTable?.StandingsLists?.[0];
+  if(list?.season && Number(list.season)!==2026) return unchanged;
+  const isTeam=key==='ConstructorStandings';
+  if(!isTeam && key!=='DriverStandings') return unchanged;
+  const round=Number(list?.round||0), rowKeys=rows.map(row=>standingsCorrectionKey(row,isTeam));
+  if(new Set(rowKeys).size!==rows.length || rowKeys.some(k=>!k)) return unchanged;
+  const points=new Map(rows.map((r,i)=>[rowKeys[i],Number(r.points)]));
+  const match=expected=>Object.entries(expected).every(([k,v])=>points.get(k)===v);
+  const preRace=isTeam?{mercedes:709,redbull:456,mclaren:456,ferrari:531}:{antonelli:427,verstappen:316,russell:282,norris:274};
+  const provisional=isTeam?{mercedes:734,redbull:485,mclaren:486}:{antonelli:442,verstappen:341,russell:292,norris:286};
+  const revised=isTeam?{mercedes:736,mclaren:484}:{russell:294,norris:284};
+  if((round===23 || round===0) && match(provisional)){
+    const updated=rows.map((r,i)=>Object.hasOwn(revised,rowKeys[i])?{...r,points:String(revised[rowKeys[i]])}:r)
+      .sort((a,b)=>Number(b.points)-Number(a.points)||Number(a.position)-Number(b.position));
+    return {rows:updated.map((r,i)=>({...r,position:String(i+1),positionText:String(i+1)})),applied:true};
+  }
+  if((round!==22 && round!==0) || !match(preRace)) return unchanged;
+  const snapshot=isTeam?ABU_DHABI_2026_STANDINGS.teams:ABU_DHABI_2026_STANDINGS.drivers;
+  const ranking=new Map(snapshot.map(([k,p],i)=>[k,{points:p,position:i+1}]));
+  // Require all points-scoring competitors, and never invent metadata for missing rows.
+  if(rowKeys.some(k=>!ranking.has(k)) || snapshot.some(([k,p])=>p>0&&!points.has(k)) || (isTeam&&rows.length!==snapshot.length)) return unchanged;
+  const updated=rows.map((r,i)=>{
+    const k=rowKeys[i], entry=ranking.get(k);
+    return {...r,points:String(entry.points),position:String(entry.position),positionText:String(entry.position),...((isTeam?k==='redbull':k==='verstappen')?{wins:'5'}:{})};
+  }).sort((a,b)=>Number(a.position)-Number(b.position));
+  return {rows:updated,applied:true};
+}
+function renderAbuDhabiStandingsCorrectionNotice(driversApplied,teamsApplied){
+  for(const [id,applied] of [['homeDrivers',driversApplied],['driverTable',driversApplied],['homeTeams',teamsApplied],['teamCards',teamsApplied]]){
+    const host=document.getElementById(id), noteId=`${id}-standings-correction`;
+    const old=document.getElementById(noteId); if(old) old.remove();
+    if(!host||!applied) continue;
+    const note=document.createElement('p'); note.id=noteId; note.className='intel-note';
+    note.append('2026 points adjusted for the Abu Dhabi FIA penalty while the data provider catches up. Official final points document pending verification. ');
+    const link=document.createElement('a');link.href=ABU_DHABI_2026_STANDINGS.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Official F1 decision report ↗';note.append(link);host.before(note);
+  }
+}
 function parseRaces(data){ return data?.MRData?.RaceTable?.Races || []; }
 function winnerMap(){ return new Map(state.winners.map(r => [String(r.round), r])); }
 function driverFullName(d){ return `${d.Driver.givenName} ${d.Driver.familyName}`; }
@@ -502,6 +558,7 @@ function renderSeasonLabels(){
 }
 function renderAll(){ renderSeasonLabels();renderNextRace();renderLeaderStrip();renderHomeStandings();renderDriverTable();renderTeams();renderFormCenter();renderAnalytics();renderCompare();renderScenario();renderMyF1();renderSeasonMilestones();renderPredictor();renderWinners();renderLatestPodium();renderCalendar();renderCircuits(); if($('#view-live')?.classList.contains('active')) renderLiveCenter(false); if($('#view-records')?.classList.contains('active')&&state.records.loaded) renderRecords(); }
 function showError(err){
+  renderAbuDhabiStandingsCorrectionNotice(false,false);
   setStatus('error','Offline'); toast('Unable to refresh live F1 data');
   const msg=`<div class="error-box"><b>Live data is temporarily unavailable.</b>${esc(err.message)}. Check your connection or try Refresh Data.</div>`;
   ['#homeDrivers','#homeTeams','#driverTable','#teamCards','#seasonLeaderCards','#trendChart','#poleLeaders','#fastestLapLeaders','#podiumLeaders','#formLeaders','#compareHero','#compareStats','#compareRounds','#scenarioResults','#myF1Dashboard','#formHero','#driverFormGuide','#teamFormLeaders','#formMilestones','#winnerGrid','#calendarGrid','#circuitGrid','#latestPodium'].forEach(s=>$(s).innerHTML=msg);
@@ -516,13 +573,16 @@ async function loadData(manual=false){
     if(driversRes.status!=='fulfilled'||scheduleRes.status!=='fulfilled') throw new Error(`Core ${season} season data is unavailable`);
     state.drivers=parseStandings(driversRes.value,'DriverStandings');
     state.teams=teamsRes.status==='fulfilled'?parseStandings(teamsRes.value,'ConstructorStandings'):[];
+    const driversCorrection=correctAbuDhabi2026Standings(season,driversRes.value,'DriverStandings',state.drivers);
+    const teamsCorrection=correctAbuDhabi2026Standings(season,teamsRes.status==='fulfilled'?teamsRes.value:null,'ConstructorStandings',state.teams);
+    state.drivers=driversCorrection.rows;state.teams=teamsCorrection.rows;
     state.races=parseRaces(scheduleRes.value);
     await sleep(350);
     state.analytics.results=mergeKnownResultOverrides(season,await getPagedRaces(`${season}/results.json`,'Results'));
     try{ await sleep(350); state.analytics.qualifying=await getPagedRaces(`${season}/qualifying.json`,'QualifyingResults'); }catch(err){ console.warn('Qualifying analytics unavailable',err); state.analytics.qualifying=[]; }
     try{ await sleep(350); state.analytics.sprints=await getPagedRaces(`${season}/sprint.json`,'SprintResults'); }catch(err){ console.warn('Sprint analytics unavailable',err); state.analytics.sprints=[]; }
     state.winners=state.analytics.results;
-    renderAll(); setStatus('online',season===CURRENT_YEAR?'Live':'Archive'); $('#lastUpdated').textContent=`${season} data loaded · ${new Intl.DateTimeFormat(undefined,{dateStyle:'medium',timeStyle:'short'}).format(new Date())}`; if(manual) toast(`${season} F1 data refreshed`);
+    renderAll(); renderAbuDhabiStandingsCorrectionNotice(driversCorrection.applied,teamsCorrection.applied); setStatus('online',driversCorrection.applied||teamsCorrection.applied?'Corrected':season===CURRENT_YEAR?'Live':'Archive'); $('#lastUpdated').textContent=`${season} data loaded · ${new Intl.DateTimeFormat(undefined,{dateStyle:'medium',timeStyle:'short'}).format(new Date())}`; if(manual) toast(`${season} F1 data refreshed`);
   }catch(err){ console.error(err); showError(err); }
 }
 function switchView(name){
