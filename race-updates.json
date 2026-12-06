@@ -2,6 +2,30 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-06T15:02:00Z",
+      "category": "FIA post-race investigation",
+      "title": "Norris summoned as third in the constructors’ standings remains unresolved",
+      "body": "FIA document 57 summons Norris over an alleged off-track advantage in his battle with Russell. On the provisional classification, McLaren leads Red Bull 486–485. A decision has not been verified; the points remain provisional.",
+      "sourceLabel": "FIA document 57 — Norris summons",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf"
+    },
+    {
+      "time": "2026-12-06T14:50:00Z",
+      "category": "Provisional race result",
+      "title": "Verstappen wins Abu Dhabi ahead of Piastri and Antonelli",
+      "body": "Verstappen wins by 1.672s from Piastri, with Antonelli third. Norris, Russell, Hamilton, Leclerc, Hadjar, Gasly and Bearman complete the provisional top ten. The final FIA race classification is pending.",
+      "sourceLabel": "FIA document 56 — Provisional race classification",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_race_classification.pdf"
+    },
+    {
+      "time": "2026-12-06T12:00:00Z",
+      "category": "Final starting grid",
+      "title": "FIA confirms Hadjar on pole for the season finale",
+      "body": "Document 48 confirms Hadjar, Antonelli, Russell and Verstappen in the first four starting positions, followed by Piastri, Hamilton and Norris.",
+      "sourceLabel": "FIA document 48 — Final starting grid",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_starting_grid.pdf"
+    },
+    {
       "time": "2026-12-05T15:27:00Z",
       "category": "Qualifying results",
       "title": "Hadjar earns maiden pole at Yas Marina",
