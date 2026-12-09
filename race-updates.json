@@ -2,6 +2,14 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-09T10:30:00Z",
+      "category": "Regulatory update",
+      "title": "FIA schedules McLaren Right of Review hearing for December 11",
+      "body": "The FIA summons McLaren to a virtual hearing on Friday at 11:00 CET (10:00 UTC). Stewards will assess admissibility and qualifying new evidence first; the penalty will only be reviewed if that threshold is met. Red Bull remains third, 485–484 over McLaren.",
+      "sourceLabel": "FIA Document 65 — Right of Review summons",
+      "sourceUrl": "https://www.fia.com/system/files/documents/doc_65_-_2026_abu_dhabi_grand_prix_-_summons_-_car_1_-_right_of_review_document_62.pdf"
+    },
+    {
       "time": "2026-12-08T20:00:00Z",
       "category": "Regulatory update",
       "title": "McLaren files Right of Review over Norris penalty",
