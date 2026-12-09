@@ -2,6 +2,22 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-08T20:00:00Z",
+      "category": "Regulatory update",
+      "title": "McLaren files Right of Review over Norris penalty",
+      "body": "McLaren confirms a petition under Article 14 to review stewards’ Document 62. The five-second penalty remains in effect; Red Bull retains third on the published standings, 485–484 over McLaren. No revised classification has been confirmed.",
+      "sourceLabel": "McLaren Racing — official statement",
+      "sourceUrl": "https://www.mclaren.com/racing/formula-1/2026/abu-dhabi-grand-prix/statement-on-right-to-review/"
+    },
+    {
+      "time": "2026-12-07T06:16:00Z",
+      "category": "FIA appeal procedure",
+      "title": "McLaren requests withdrawal of original appeal notice",
+      "body": "McLaren requested withdrawal at 06:16 UTC on December 7. In its December 8 decision, the FIA court accepted the withdrawal and closed case ICA-IAW-2026-05. The original penalty was not overturned; the separate Right of Review is a different proceeding.",
+      "sourceLabel": "FIA International Court of Appeal — decision dated December 8",
+      "sourceUrl": "https://www.fia.com/sites/default/files/documents/ica-iaw-2026-05-2026-12-08-ica_president_decision_withdrawal_of_intention_to_appeal-web.pdf"
+    },
+    {
       "time": "2026-12-06T18:55:00Z",
       "category": "FIA championship points",
       "title": "FIA publishes season points with McLaren appeal caveat",
