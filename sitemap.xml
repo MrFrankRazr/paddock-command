@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://paddockcommand.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://paddockcommand.com/about.html</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://paddockcommand.com/news.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://paddockcommand.com/race-weekend.html</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://paddockcommand.com/articles.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://paddockcommand.com/understanding-f1-standings.html</loc>
@@ -373,5 +373,9 @@
   <url>
     <loc>https://paddockcommand.com/2026-abu-dhabi-grand-prix-preview-yas-marina.html</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://paddockcommand.com/aston-martin-jonathan-wheatley-team-principal-2027.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
