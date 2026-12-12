@@ -1,4 +1,4 @@
-const CACHE='paddock-command-v2.7.1-standings-20261206';
+const CACHE='paddock-command-v2.7.1-editorial-20261211';
 const SHELL=["/", "/index.html", "/styles.css?v=2.7.1", "/seo.css?v=2.7.1", "/app.js?v=2.7.1", "/monetization-config.js?v=2.7.1", "/monetization.js?v=2.7.1", "/offline.html", "/manifest.webmanifest", "/logo.svg", "/favicon.svg", "/icon-192.png", "/icon-512.png", "/standings.html", "/drivers.html", "/constructors.html", "/calendar.html", "/circuits.html", "/records.html", "/articles.html", "/newsletter.html", "/newsletter.js?v=2.7.1", "/2026-italian-grand-prix-preview.html"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

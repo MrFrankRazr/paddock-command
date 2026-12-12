@@ -2,6 +2,14 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-11T17:07:00Z",
+      "category": "Regulatory update",
+      "title": "McLaren hearing reported held; FIA ruling still pending",
+      "body": "December 11 reporting says the scheduled hearing took place. No admissibility decision or revised classification has been verified in the FIA register. Red Bull remains third on 485 points, McLaren fourth on 484.",
+      "sourceLabel": "F1 Live Pulse — December 11 hearing report",
+      "sourceUrl": "https://blog.f1livepulse.com/mclaren-norris-review-verdict-delayed-fia-stewards"
+    },
+    {
       "time": "2026-12-09T10:30:00Z",
       "category": "Regulatory update",
       "title": "FIA schedules McLaren Right of Review hearing for December 11",
@@ -16,6 +24,14 @@
       "body": "McLaren confirms a petition under Article 14 to review stewards’ Document 62. The five-second penalty remains in effect; Red Bull retains third on the published standings, 485–484 over McLaren. No revised classification has been confirmed.",
       "sourceLabel": "McLaren Racing — official statement",
       "sourceUrl": "https://www.mclaren.com/racing/formula-1/2026/abu-dhabi-grand-prix/statement-on-right-to-review/"
+    },
+    {
+      "time": "2026-12-08T15:56:00Z",
+      "category": "Post-season test",
+      "title": "Hadjar leads Abu Dhabi test as Pirelli reports 2,759 laps",
+      "body": "The December 8 test concluded with Hadjar fastest in 1:24.870, ahead of Norris and Vesti. Pirelli reports 14,570 km of running on 2026 and 2027 tyre ranges. Testing does not award championship points.",
+      "sourceLabel": "Pirelli — official post-season test report",
+      "sourceUrl": "https://press.pirelli.com/more-than-14000-kilometres-covered-in-pirellis-end-of-season-test"
     },
     {
       "time": "2026-12-07T06:16:00Z",

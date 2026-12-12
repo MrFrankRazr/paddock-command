@@ -100,8 +100,8 @@ function renderAbuDhabiStandingsCorrectionNotice(driversApplied,teamsApplied){
     const old=document.getElementById(noteId); if(old) old.remove();
     if(!host||!applied) continue;
     const note=document.createElement('p'); note.id=noteId; note.className='intel-note';
-    note.append('2026 points adjusted for the Abu Dhabi FIA penalty while the data provider catches up. Official final points document pending verification. ');
-    const link=document.createElement('a');link.href=ABU_DHABI_2026_STANDINGS.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Official F1 decision report ↗';note.append(link);host.before(note);
+    note.append('2026 points adjusted for the Abu Dhabi FIA penalty while the data provider catches up. FIA Document 64 confirms the published points; McLaren’s Right of Review remains pending. ');
+    const link=document.createElement('a');link.href='https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf';link.target='_blank';link.rel='noopener noreferrer';link.textContent='FIA championship points (Document 64) ↗';note.append(link);host.before(note);
   }
 }
 function parseRaces(data){ return data?.MRData?.RaceTable?.Races || []; }
