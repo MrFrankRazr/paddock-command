@@ -2,6 +2,14 @@
   "event": "2026 Abu Dhabi Grand Prix",
   "updates": [
     {
+      "time": "2026-12-12T08:15:00Z",
+      "category": "Regulatory update",
+      "title": "FIA rejects McLaren review; Red Bull retains third",
+      "body": "Document 67 accepts the filing on timing grounds but rejects the evidence threshold. The 360-degree footage was available at the original hearing and was not significant. Norris remains fifth; Red Bull retains third, 485–484 over McLaren.",
+      "sourceLabel": "FIA Document 67 — Right of Review decision",
+      "sourceUrl": "https://www.fia.com/system/files/documents/doc_67_-_2026_abu_dhai_grand_prix_-_decision_-_mclaren_right_of_review_document_62.pdf"
+    },
+    {
       "time": "2026-12-11T17:07:00Z",
       "category": "Regulatory update",
       "title": "McLaren hearing reported held; FIA ruling still pending",
